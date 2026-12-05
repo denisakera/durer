@@ -1,0 +1,24 @@
+OK
+islands: 2708 front labels, 2684 unassigned fragments, 60 larger than 3 mm^2, largest 29.7 mm^2
+   stray 29.7 mm^2 at x 2898-3059 y 1380-1441
+   stray 22.5 mm^2 at x 2056-2199 y 1344-1437
+   stray 20.4 mm^2 at x 2252-3491 y 264-270
+   stray 20.0 mm^2 at x 251-798 y 2516-2534
+   stray 15.5 mm^2 at x 169-316 y 244-351
+   stray 14.6 mm^2 at x 2831-2927 y 987-1041
+front copper 46.0% of board; copper in lines <= 0.18 mm wide: 11.7% of copper
+net GND      pads  7 groups 1
+net K1       pads  1 groups 1
+net K2       pads  1 groups 1
+net K3       pads  1 groups 1
+net K4       pads  1 groups 1
+net K5       pads  1 groups 1
+net N_CTL    pads  2 groups 1
+net N_DIS    pads  2 groups 1
+net N_OUT    pads  2 groups 1
+net N_T      pads  9 groups 1
+net VCC      pads  6 groups 1
+note: pad U1.4 (VCC) sits on another island: halo + back route
+note: pad U1.8 (VCC) sits on another island: halo + back route
+note: pad C3.1 (VCC) sits on another island: halo + back route
+note: pad PZ1.2 (GND) sits on another island: halo + back route

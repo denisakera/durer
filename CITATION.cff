@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use or exhibit these boards, please cite the repository."
+title: "Durer Circuit Series: Landscape with the Cannon (1518) as three working printed circuit boards"
+type: software
+authors:
+  - family-names: "Reshef Kera"
+    given-names: "Denisa"
+    affiliation: "Bar-Ilan University, STS graduate program"
+date-released: 2026-12-05
+version: "1.0.0"
+repository-code: "https://github.com/denisakera/durer"
+license: "MIT AND CERN-OHL-P-2.0"
+keywords:
+  - printed circuit board
+  - etching
+  - Albrecht Durer
+  - lickometer
+  - open hardware
+  - media archaeology
+  - circuit art
+abstract: >
+  Three open-hardware boards that turn the Metropolitan Museum scan of Albrecht Durer's
+  iron etching Landscape with the Cannon (1518) into working front copper: a lickometer,
+  a lick counter and a touch organ. The engraved lines are the conductors; narrow seams
+  cut along existing contours split the picture into electrical islands; all components
+  are through-hole and mounted visibly on the front. Includes the Python pipeline
+  (binarise, cut, stitch, place, route, verify, export Gerbers), schematics, parts lists
+  and fabrication files.

@@ -1,0 +1,46 @@
+OK
+islands: 2704 front labels, 2645 unassigned fragments, 60 larger than 3 mm^2, largest 22.5 mm^2
+   stray 22.5 mm^2 at x 2056-2199 y 1344-1437
+   stray 20.4 mm^2 at x 2252-3491 y 264-270
+   stray 20.0 mm^2 at x 251-798 y 2516-2534
+   stray 16.0 mm^2 at x 1594-1695 y 1532-1585
+   stray 15.5 mm^2 at x 169-316 y 244-351
+   stray 14.6 mm^2 at x 2831-2927 y 987-1041
+front copper 46.4% of board; copper in lines <= 0.18 mm wide: 11.5% of copper
+net GND      pads 12 groups 1
+net NC1      pads  1 groups 1
+net NC2      pads  1 groups 1
+net NC3      pads  1 groups 1
+net NC4      pads  1 groups 1
+net N_B1     pads  3 groups 1
+net N_C      pads  4 groups 1
+net N_CLK    pads  2 groups 1
+net N_CTL    pads  2 groups 1
+net N_Da     pads  2 groups 1
+net N_Db     pads  2 groups 1
+net N_Dc     pads  2 groups 1
+net N_Dd     pads  2 groups 1
+net N_De     pads  2 groups 1
+net N_Df     pads  2 groups 1
+net N_Dg     pads  2 groups 1
+net N_E1B2   pads  2 groups 1
+net N_LEDA   pads  2 groups 1
+net N_RST    pads  4 groups 1
+net N_Sa     pads  2 groups 1
+net N_Sb     pads  2 groups 1
+net N_Sc     pads  2 groups 1
+net N_Sd     pads  2 groups 1
+net N_Se     pads  2 groups 1
+net N_Sf     pads  2 groups 1
+net N_Sg     pads  2 groups 1
+net N_THR    pads  4 groups 1
+net SENSE    pads  1 groups 1
+net VCC      pads 13 groups 1
+note: pad U2.3 (VCC) sits on another island: halo + back route
+note: pad U2.16 (VCC) sits on another island: halo + back route
+note: pad U1.4 (VCC) sits on another island: halo + back route
+note: pad U1.8 (VCC) sits on another island: halo + back route
+note: pad R5.2 (VCC) sits on another island: halo + back route
+note: pad C3.1 (VCC) sits on another island: halo + back route
+note: pad SW1.3 (VCC) sits on another island: halo + back route
+note: pad SW1.4 (VCC) sits on another island: halo + back route

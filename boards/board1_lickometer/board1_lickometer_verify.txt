@@ -1,0 +1,16 @@
+OK
+islands: 2620 front labels, 2611 unassigned fragments, 56 larger than 3 mm^2, largest 22.5 mm^2
+   stray 22.5 mm^2 at x 2056-2199 y 1344-1437
+   stray 20.4 mm^2 at x 2252-3491 y 264-270
+   stray 20.0 mm^2 at x 251-798 y 2516-2534
+   stray 16.0 mm^2 at x 1594-1695 y 1532-1585
+   stray 15.5 mm^2 at x 169-316 y 244-351
+   stray 14.6 mm^2 at x 2831-2927 y 987-1041
+front copper 46.3% of board; copper in lines <= 0.18 mm wide: 11.6% of copper
+net GND      pads  3 groups 1
+net N_B1     pads  3 groups 1
+net N_C      pads  3 groups 1
+net N_E1B2   pads  2 groups 1
+net N_LEDA   pads  2 groups 1
+net SENSE    pads  1 groups 1
+net VCC      pads  2 groups 1

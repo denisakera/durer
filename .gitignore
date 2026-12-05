@@ -1,0 +1,6 @@
+# derived caches, rebuilt on first run
+__pycache__/
+src/_ink_cache.npy
+*.pyc
+.DS_Store
+Thumbs.db

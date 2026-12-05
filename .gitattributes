@@ -1,0 +1,9 @@
+* text=auto
+*.gbr text eol=lf
+*.drl text eol=lf
+*.py text eol=lf
+*.md text
+*.png binary
+*.jpg binary
+*.zip binary
+*.npy binary
