@@ -1,5 +1,8 @@
 # Durer Circuit Series: *Landscape with the Cannon* (1518) as three working boards
 
+This folder is the through-hole series. For the two surface-mount touch plates by yair (5shekel), see
+[`../plate/`](../plate/) and [`../burin/`](../burin/); the root [README](../README.md) compares the approaches.
+
 One edition in three states: **sense, measure, play**. Each board is the full etching
 (Met scan DP815897, plate about 321 x 216 mm) turned into front copper. The engraved lines are
 the conductors. The uncut landscape carries +9 V, the barn roof is cut free as the ground island and

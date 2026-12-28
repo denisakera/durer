@@ -6,8 +6,10 @@ authors:
   - family-names: "Reshef Kera"
     given-names: "Denisa"
     affiliation: "Bar-Ilan University, STS graduate program"
-date-released: 2026-12-05
-version: "1.0.0"
+  - name: "yair (GitHub 5shekel)"
+    website: "https://github.com/5shekel"
+date-released: 2026-12-28
+version: "1.1.0"
 repository-code: "https://github.com/denisakera/durer"
 license: "MIT AND CERN-OHL-P-2.0"
 keywords:
@@ -25,4 +27,6 @@ abstract: >
   cut along existing contours split the picture into electrical islands; all components
   are through-hole and mounted visibly on the front. Includes the Python pipeline
   (binarise, cut, stitch, place, route, verify, export Gerbers), schematics, parts lists
-  and fabrication files.
+  and fabrication files, plus two surface-mount resistive touch plates by yair (5shekel):
+  a KiCad plate and a Gerber-writer plate with nine amber LEDs lighting the barn windows
+  through translucent FR-4, each with its own checks and an offline assembly guide.
