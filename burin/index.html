@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burin — Interactive assembly guide</title>
+  <link rel="icon" href="mark.png">
+  <link rel="stylesheet" href="guide.css">
+  <script defer src="parts.js"></script>
+  <script defer src="guide.js"></script>
+</head>
+<body>
+  <header>
+    <img src="mark.png" width="49" alt="Dürer monogram">
+    <b>Burin</b>
+    <span>Landscape with the Cannon <i>·</i> 1518</span>
+    <a href="burin.zip" download>Gerbers ↓</a>
+  </header>
+  <main>
+    <section aria-label="Front copper viewer">
+      <nav aria-label="Plate views">
+        <button data-view="plate">Full plate</button>
+        <button data-view="contacts">Electrodes</button>
+        <button data-view="pads">Solder lands</button>
+        <button data-view="windows">Windows</button>
+        <button id="toggle" aria-label="Hot zones" title="Hot zones" aria-pressed="true">Hot zones</button>
+      </nav>
+      <div class="modes" aria-label="Display controls">
+        <button id="model" aria-pressed="false">3D view</button>
+        <button id="parts" aria-pressed="false">Components</button>
+        <button id="flip">Flip to rear</button>
+        <button id="lights" aria-pressed="true">Glow</button>
+      </div>
+      <div id="stage">
+        <canvas tabindex="0" aria-label="Plate viewer. Arrows pan, plus and minus zoom, Home fits the plate. In 3D drag to rotate or Shift-drag to pan."></canvas>
+        <div id="labels"></div>
+        <div id="status" role="status">Loading the plate…</div>
+      </div>
+      <footer>
+        <span id="hint">Select a label · Drag to pan · Scroll to zoom</span>
+        <div class="zoom">
+          <button id="out" aria-label="Zoom out">−</button>
+          <output id="level"></output>
+          <button id="in" aria-label="Zoom in">+</button>
+          <button id="fit" aria-label="Fit full plate" title="Fit full plate">⛶</button>
+        </div>
+      </footer>
+    </section>
+    <aside>
+      <div class="meta">Two-sided assembly &nbsp; / &nbsp; 320 × 217 mm</div>
+      <h1>Assembly guide</h1>
+      <div id="info" aria-live="polite"></div>
+      <div class="sub"><h2>Bench checklist</h2><span id="count"></span></div>
+      <progress max="7" value="0" aria-label="Completed steps"></progress>
+      <div id="steps"></div>
+      <div class="sub"><h2>Reference images</h2></div>
+      <div class="links">
+        <a href="assembly.png" target="_blank">Solder key ↗</a>
+        <a href="power.png" target="_blank">Power ↗</a>
+        <a href="rear.png" target="_blank">Back ↗</a>
+        <a href="rear-key.png" target="_blank">LED key ↗</a>
+        <a href="windows.png" target="_blank">Glow preview ↗</a>
+        <a href="locator.png" target="_blank">Contacts ↗</a>
+        <a href="front.png" target="_blank">Plate ↗</a>
+        <a href="populated.png" target="_blank">Fitted parts ↗</a>
+        <a href="emitter.png" target="_blank">Fitted LED ↗</a>
+      </div>
+    </aside>
+  </main>
+</body>
+</html>

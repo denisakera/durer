@@ -1,0 +1,16 @@
+Three tented 0.30 mm PTH transitions reach AIN, VCC and GND.
+Rear J2, left to right: +3 V, GND, AIN. Exposed mm²: 6.98, 7.26, 7.41
+Plotted rear legend clears solder and glazing openings by 0.20 mm in the sampled plot.
+Rear: 39 isolated exposed lands. Nine separate series branches; rail connectivity retained
+after 0.075 mm erosion, and no inter-net mergers after 0.10 mm dilation.
+Gerbv / front crop at 40 samples per mm. Five distinct nets, all endpoints connected.
+Connectivity retained after 0.05 mm radial erosion, including five hatch sample areas.
+Twelve independent solder openings; wettable area 0.68–2.80 mm².
+SENSE: sampled clearance to other copper >= 0.202 mm
+  Exposed above y=153 mm: 225.01 mm²
+DRIVE: sampled clearance to other copper >= 0.211 mm
+  Exposed above y=153 mm: 45.12 mm²
+GND: sampled clearance to other copper >= 0.211 mm
+AIN: sampled clearance to other copper >= 0.211 mm
+VCC: sampled clearance to other copper >= 0.211 mm
+Each of nine windows has a clear 2.4 × 1.2 mm central path on all four plotted layers.
